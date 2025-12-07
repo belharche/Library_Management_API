@@ -1,0 +1,50 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Library.Infrastracture/1.0.0": {
+        "dependencies": {
+          "Library.Application": "1.0.0",
+          "Library.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Library.Infrastracture.dll": {}
+        }
+      },
+      "Library.Application/1.0.0": {
+        "dependencies": {
+          "Library.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Library.Application.dll": {}
+        }
+      },
+      "Library.Domain/1.0.0": {
+        "runtime": {
+          "Library.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Library.Infrastracture/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Library.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Library.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

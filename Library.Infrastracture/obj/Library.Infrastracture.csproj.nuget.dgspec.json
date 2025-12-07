@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Infrastracture/Library.Infrastracture.csproj": {}
+  },
+  "projects": {
+    "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/Library.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/Library.Application.csproj",
+        "projectName": "Library.Application",
+        "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/Library.Application.csproj",
+        "packagesPath": "/home/brahim/.nuget/packages/",
+        "outputPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/brahim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj",
+        "projectName": "Library.Domain",
+        "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj",
+        "packagesPath": "/home/brahim/.nuget/packages/",
+        "outputPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/brahim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Infrastracture/Library.Infrastracture.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Infrastracture/Library.Infrastracture.csproj",
+        "projectName": "Library.Infrastracture",
+        "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Infrastracture/Library.Infrastracture.csproj",
+        "packagesPath": "/home/brahim/.nuget/packages/",
+        "outputPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Infrastracture/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/brahim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/Library.Application.csproj": {
+                "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Application/Library.Application.csproj"
+              },
+              "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
