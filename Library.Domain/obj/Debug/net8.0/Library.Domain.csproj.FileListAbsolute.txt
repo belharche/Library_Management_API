@@ -1,0 +1,11 @@
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/bin/Debug/net8.0/Library.Domain.deps.json
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/bin/Debug/net8.0/Library.Domain.dll
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/bin/Debug/net8.0/Library.Domain.pdb
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.AssemblyInfoInputs.cache
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.AssemblyInfo.cs
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.csproj.CoreCompileInputs.cache
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.dll
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/refint/Library.Domain.dll
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/Library.Domain.pdb
+/home/brahim/Desktop/LibraryManagement_CleanArch/Library.Domain/obj/Debug/net8.0/ref/Library.Domain.dll
